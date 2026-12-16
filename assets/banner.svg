@@ -1,1 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Muhammad Tayyab — Project Index"><defs><linearGradient id="bg"><stop stop-color="#0b111c"/><stop offset="1" stop-color="#14283a"/></linearGradient></defs><rect width="1280" height="300" rx="22" fill="url(#bg)"/><circle cx="1110" cy="100" r="55" fill="none" stroke="#74e0ed" stroke-opacity=".25"/><path d="m830 300 140-120 75 55 112-115 123 110v70" fill="#74e0ed" fill-opacity=".08"/><path d="m970 180 75 55 112-115" fill="none" stroke="#c5f46b" stroke-opacity=".5"/><rect x="58" y="52" width="35" height="4" rx="2" fill="#74e0ed"/><text x="107" y="60" fill="#9bb0c0" font-size="14" font-family="monospace" letter-spacing="3">PROJECT INDEX</text><text x="56" y="151" fill="#f1f5f9" font-size="63" font-weight="700" font-family="Arial, sans-serif" letter-spacing="-2">Muhammad Tayyab</text><text x="59" y="207" fill="#aabcca" font-size="24" font-family="Arial, sans-serif">Explore the repositories.</text><text x="59" y="263" fill="#7390a3" font-size="13" font-family="monospace" letter-spacing="2">CODE / CREATE / PLAY</text></svg>
+
+<svg width="1500" height="500" viewBox="0 0 1500 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080d1c"/>
+      <stop offset="55%" stop-color="#11172e"/>
+      <stop offset="100%" stop-color="#241344"/>
+    </linearGradient>
+    <linearGradient id="neon">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1500" height="500" fill="url(#bg)"/>
+
+  <g stroke="#5865a8" opacity=".15">
+    <path d="M0 100H1500 M0 200H1500 M0 300H1500 M0 400H1500"/>
+    <path d="M150 0V500 M300 0V500 M450 0V500 M600 0V500 M750 0V500 M900 0V500 M1050 0V500 M1200 0V500 M1350 0V500"/>
+  </g>
+
+  <circle cx="1230" cy="250" r="180" fill="#743bdb" opacity=".08"/>
+  <circle cx="1230" cy="250" r="130" fill="none" stroke="#9b5cff" stroke-width="2" opacity=".5"/>
+  <circle cx="1230" cy="250" r="95" fill="none" stroke="#00d9ff" opacity=".5"/>
+
+  <g fill="none" stroke="url(#neon)" stroke-width="2" opacity=".8" filter="url(#glow)">
+    <path d="M1050 70H1120L1170 120H1280"/>
+    <path d="M1100 400L1170 350H1280L1350 280"/>
+  </g>
+
+  <g font-family="Arial, sans-serif">
+    <text x="115" y="145" fill="#00e5ff" font-size="22" letter-spacing="7">SOFTWARE ENGINEER &amp; CREATIVE DEVELOPER</text>
+    <text x="110" y="240" fill="#ffffff" font-size="76" font-weight="bold">TAYYAB</text>
+    <rect x="115" y="270" width="460" height="4" rx="2" fill="url(#neon)"/>
+    <text x="115" y="325" fill="#d0d4e8" font-size="24" letter-spacing="2">BUILDING DIGITAL WORLDS &amp; EXPERIENCES</text>
+    <text x="115" y="385" fill="#8993b7" font-size="20">GAME DEV  •  WEB DEV  •  APP DEV  •  3D DESIGN</text>
+    <text x="115" y="430" fill="#00d9ff" font-size="17" letter-spacing="3">UNITY | UNREAL | C# | BLENDER | WEB TECHNOLOGIES</text>
+  </g>
+
+  <g fill="#00e5ff" filter="url(#glow)">
+    <circle cx="1050" cy="70" r="4"/>
+    <circle cx="1280" cy="120" r="4"/>
+    <circle cx="1350" cy="280" r="4"/>
+  </g>
+</svg>
