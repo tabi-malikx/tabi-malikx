@@ -29,4 +29,4 @@ Browse the repositories below for project documentation and development notes.
 | Repository |
 | --- |
 | [Morphic](https://github.com/tabi-malikx/morphic-discord-bot) |
-| [Discord Community Manager](https://github.com/tabi-malikx/discord-community-manager) |
+| [Guildwarden](https://github.com/tabi-malikx/guildwarden) |
